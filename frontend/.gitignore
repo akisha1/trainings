@@ -1,0 +1,13 @@
+# Зависимости
+node_modules/
+
+# Build файлы
+dist/
+build/
+
+# Переменные окружения
+.env
+.env.local
+
+
+
